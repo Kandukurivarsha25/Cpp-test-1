@@ -4,55 +4,34 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Monthname
+namespace Studentresult
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            int month;
-            Console.WriteLine("Enter month number");
-            month = Convert.ToInt32(Console.ReadLine());
-            switch (month)
+            char grade;
+            Console.WriteLine("Enter grade");
+            grade=Convert.ToChar(Console.ReadLine());
+            switch (grade)
             {
-                case 1:
-                    Console.WriteLine("January");
+                case 'A':
+                    Console.WriteLine("Excellent");
                     break;
-                case 2:
-                    Console.WriteLine("February");
+                case 'B':
+                    Console.WriteLine("Very Good");
                     break;
-                case 3:
-                    Console.WriteLine("March");
+                case 'C':
+                    Console.WriteLine("Good");
                     break;
-                case 4:
-                    Console.WriteLine("April");
+                case 'D':
+                    Console.WriteLine("Pass");
                     break;
-                case 5:
-                    Console.WriteLine("May");
-                    break;
-                case 6:
-                    Console.WriteLine("June");
-                    break;
-                case 7:
-                    Console.WriteLine("July");
-                    break;
-                case 8:
-                    Console.WriteLine("August");
-                    break;
-                case 9:
-                    Console.WriteLine("September");
-                    break;
-                case 10:
-                    Console.WriteLine("October");
-                    break;
-                case 11:
-                    Console.WriteLine("November");
-                    break;
-                case 12:
-                    Console.WriteLine("December");
+                case 'F':
+                    Console.WriteLine("Fail");
                     break;
                 default:
-                    Console.WriteLine("Invalid Number");
+                    Console.WriteLine("Invalid grade");
                     break;
             }
             Console.ReadLine();
